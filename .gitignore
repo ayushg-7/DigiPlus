@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+data/*.csv
+outputs/*.csv
+outputs/pipeline.db*
+outputs/incidents.csv
+outputs/sleeping_cells.csv

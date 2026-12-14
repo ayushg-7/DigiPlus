@@ -1,0 +1,6 @@
+streamlit
+pandas
+plotly
+streamlit>=1.40
+pandas>=2.2
+plotly>=5.24
